@@ -166,6 +166,35 @@ RSS_FEED_LIMIT = 50
 # so the blog index shows a sensible chronology — they are NOT manufactured to
 # pre-date real events.
 POST_META = {
+    "2026-12-17-agent-sandboxing-01-what-it-is.md": {
+    "slug": "agent-sandboxing-01-what-it-is",
+    "date": "2026-12-17",
+    "tags": ["Forward Deployed Engineer", "AI Security", "Production Engineering", "Sandboxing", "Enterprise AI", "Firecracker", "Capability Gating"],
+    "audience": "Forward-deployed engineers and technical leaders responsible for production AI deployments.",
+    "excerpt": "Why containers aren't enough for enterprise agents, and the three-layer sandbox stack that keeps agents from escaping their intended environment.",
+    "series": "Agent Sandboxing",
+    "series_position": 1,
+    "series_total": 4,
+    "featured": True,
+    "citations": [
+        {"title": "Firecracker — lightweight virtualization for micro-VMs", "url": "https://github.com/firecracker-microvm/firecracker", "context": "Kernel isolation layer"},
+        {"title": "Seccomp — Linux kernel seccomp profiles for capability control", "url": "https://github.com/seccomp/libseccomp", "context": "Capability gating"}
+    ]
+},
+    "2026-12-18-agent-sandboxing-02-testing-with-adk.md": {
+        "slug": "agent-sandboxing-02-testing-with-adk",
+        "date": "2026-12-18",
+        "tags": ["Forward Deployed Engineer", "AI Security", "Testing", "Google ADK"],
+        "audience": "Forward-deployed engineers who need to prove sandbox security to clients and auditors.",
+        "excerpt": "How to use Google ADK to systematically test that your agent respects sandbox boundaries under adversarial conditions.",
+        "series": "Agent Sandboxing",
+        "series_position": 2,
+        "series_total": 4,
+        "featured": False,
+        "citations": [
+            {"title": "Google ADK — Agent Development Kit documentation", "url": "https://developers.google.com/adk", "context": "Testing framework"}
+        ]
+    },
     # --- Consulting (philosophy / how I work) ---
     "2026-10-21-opening-my-consulting-practice.md": {"slug": "opening-my-consulting-practice", "date": "2026-10-21", "tags": ["Consulting", "Forward Deployed Engineer", "AI Engineering", "Go-to-Market"], "audience": "AI and technical teams bringing promising demos to dependable production — and the founders and leaders guiding them.", "excerpt": "I'm opening up my consulting, focused on forward deployed engineering for AI and technical teams. One of the most remarkable things about this moment in AI is how quickly an idea becomes a convincing demo — and the most meaningful work is turning that demo into dependable value inside a customer's real environment. Here's the work I'd love to help with, and why it matters to me.", "featured": True, "citations": [{"title": "Palantir Technologies — overview (origin of the forward deployed engineer)", "url": "https://en.wikipedia.org/wiki/Palantir_Technologies", "context": "Where forward deployment began"}, {"title": "Liz Wiseman — author of 'Multipliers'", "url": "https://en.wikipedia.org/wiki/Liz_Wiseman", "context": "The multiplier mindset I try to hold to"}]},
     "2026-10-20-consulting-multiplier-mindset.md": {"slug": "consulting-multiplier-mindset", "date": "2026-10-20", "tags": ["Consulting", "Forward Deployed Engineer", "Leadership", "Go-to-Market"], "audience": "Consultants, forward-deployed engineers, and the teams who hire them.", "excerpt": "The best outcome of a consulting engagement isn't that the consultant becomes indispensable — it's that the team no longer needs them. The multiplier mindset — amplifying a team's capability instead of creating dependency — is both the more honorable goal and the better business, and it's the heart of forward-deployed work done well.", "citations": [{"title": "Liz Wiseman — author of 'Multipliers'", "url": "https://en.wikipedia.org/wiki/Liz_Wiseman", "context": "The multiplier vs. diminisher distinction"}, {"title": "Palantir Technologies — overview (origin of the forward deployed engineer)", "url": "https://en.wikipedia.org/wiki/Palantir_Technologies", "context": "Forward-deployed work and making yourself unnecessary"}]},
@@ -8750,3 +8779,4 @@ if __name__ == "__main__":
     if new_urls:
         print(f"\nPinging IndexNow for {len(new_urls)} new/updated post(s)...")
         indexnow_ping(new_urls)
+
