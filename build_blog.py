@@ -174,7 +174,7 @@ POST_META = {
     "excerpt": "Why containers aren't enough for enterprise agents, and the three-layer sandbox stack that keeps agents from escaping their intended environment.",
     "series": "Agent Sandboxing",
     "series_position": 1,
-    "series_total": 4,
+    "series_total": 2,
     "featured": True,
     "citations": [
         {"title": "Firecracker — lightweight virtualization for micro-VMs", "url": "https://github.com/firecracker-microvm/firecracker", "context": "Kernel isolation layer"},
@@ -189,7 +189,7 @@ POST_META = {
         "excerpt": "How to use Google ADK to systematically test that your agent respects sandbox boundaries under adversarial conditions.",
         "series": "Agent Sandboxing",
         "series_position": 2,
-        "series_total": 4,
+        "series_total": 2,
         "featured": False,
         "citations": [
             {"title": "Google ADK — Agent Development Kit documentation", "url": "https://developers.google.com/adk", "context": "Testing framework"}
