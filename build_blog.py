@@ -195,6 +195,35 @@ POST_META = {
             {"title": "Google ADK — Agent Development Kit documentation", "url": "https://developers.google.com/adk", "context": "Testing framework"}
         ]
     },
+
+    "2026-12-25-agent-patterns-01-production-deployment-patterns.md": {
+        "slug": "agent-patterns-01-production-deployment-patterns",
+        "date": "2026-12-25",
+        "tags": ["Forward Deployed Engineer", "AI Engineering", "Production Engineering", "DevOps", "Enterprise AI"],
+        "audience": "Forward-deployed engineers and technical leaders responsible for production AI deployments.",
+        "excerpt": "Proven patterns for moving agents from prototype to production at enterprise scale. When LangChain publishes posts about patterns or everything you need to take an agent to production, they're addressing the fundamental challenge Forward Deployed Engineers face daily: the gap between a working prototype and a production-ready agent that operates reliably in real-world enterprise environments.",
+        "series": "Agent Patterns",
+        "series_position": 1,
+        "series_total": 2,
+        "featured": True,
+        "citations": [
+            {"title": "LangChain Blog — Everything You Need to Take an Agent to Production", "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents", "context": "Reference pattern post"}
+        ]
+    },
+    "2026-12-26-agent-patterns-02-persistent-agents.md": {
+        "slug": "agent-patterns-02-persistent-agents",
+        "date": "2026-12-26",
+        "tags": ["AI Agents", "State Management", "Persistence", "Production Engineering"],
+        "audience": "Forward-deployed engineers needing to manage state, memory, and long-running context across agent lifecycles.",
+        "excerpt": "Managing state, memory, and long-running context across agent lifecycles. Persistent agents require sophisticated memory tiers, checkpoint-driven state machines, and hierarchical summarization to prevent context windows from blowing up and to ensure reliable multi-turn interactions.",
+        "series": "Agent Patterns",
+        "series_position": 2,
+        "series_total": 2,
+        "featured": False,
+        "citations": [
+            {"title": "LangChain Blog — Patterns for Building Persistent Agents", "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents", "context": "Reference pattern post"}
+        ]
+    },
     # --- Consulting (philosophy / how I work) ---
     "2026-10-21-opening-my-consulting-practice.md": {"slug": "opening-my-consulting-practice", "date": "2026-10-21", "tags": ["Consulting", "Forward Deployed Engineer", "AI Engineering", "Go-to-Market"], "audience": "AI and technical teams bringing promising demos to dependable production — and the founders and leaders guiding them.", "excerpt": "I'm opening up my consulting, focused on forward deployed engineering for AI and technical teams. One of the most remarkable things about this moment in AI is how quickly an idea becomes a convincing demo — and the most meaningful work is turning that demo into dependable value inside a customer's real environment. Here's the work I'd love to help with, and why it matters to me.", "featured": True, "citations": [{"title": "Palantir Technologies — overview (origin of the forward deployed engineer)", "url": "https://en.wikipedia.org/wiki/Palantir_Technologies", "context": "Where forward deployment began"}, {"title": "Liz Wiseman — author of 'Multipliers'", "url": "https://en.wikipedia.org/wiki/Liz_Wiseman", "context": "The multiplier mindset I try to hold to"}]},
     "2026-10-20-consulting-multiplier-mindset.md": {"slug": "consulting-multiplier-mindset", "date": "2026-10-20", "tags": ["Consulting", "Forward Deployed Engineer", "Leadership", "Go-to-Market"], "audience": "Consultants, forward-deployed engineers, and the teams who hire them.", "excerpt": "The best outcome of a consulting engagement isn't that the consultant becomes indispensable — it's that the team no longer needs them. The multiplier mindset — amplifying a team's capability instead of creating dependency — is both the more honorable goal and the better business, and it's the heart of forward-deployed work done well.", "citations": [{"title": "Liz Wiseman — author of 'Multipliers'", "url": "https://en.wikipedia.org/wiki/Liz_Wiseman", "context": "The multiplier vs. diminisher distinction"}, {"title": "Palantir Technologies — overview (origin of the forward deployed engineer)", "url": "https://en.wikipedia.org/wiki/Palantir_Technologies", "context": "Forward-deployed work and making yourself unnecessary"}]},
@@ -8779,4 +8808,6 @@ if __name__ == "__main__":
     if new_urls:
         print(f"\nPinging IndexNow for {len(new_urls)} new/updated post(s)...")
         indexnow_ping(new_urls)
+
+
 
